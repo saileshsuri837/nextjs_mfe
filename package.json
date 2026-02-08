@@ -1,0 +1,21 @@
+{
+  "name": "cricscorz",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix shell\" \"npm run dev --prefix scorecard -- -p 3001\" \"npm run dev --prefix commentary -- -p 3002\"",
+    "build": "npm run build --prefix shell && npm run build --prefix scorecard && npm run build --prefix commentary",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@module-federation/nextjs-mf": "^6.4.0",
+    "concurrently": "^9.2.1",
+    "next": "^13.5.11",
+    "webpack": "^5.105.0"
+  }
+}
