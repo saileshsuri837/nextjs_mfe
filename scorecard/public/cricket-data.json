@@ -1,0 +1,107 @@
+{
+  "match_1": {
+    "id": "match_1",
+    "title": "India vs Australia - ODI",
+    "date": "8 February 2026",
+    "venue": "Melbourne Cricket Ground",
+    "status": "Innings 1 - Live",
+    "teams": {
+      "batting": {
+        "name": "India",
+        "runs": 245,
+        "wickets": 3,
+        "overs": 32.4
+      },
+      "bowling": {
+        "name": "Australia",
+        "runs": 245,
+        "wickets": 3,
+        "overs": 32.4
+      }
+    },
+    "currentBatsman": {
+      "name": "Virat Kohli",
+      "runs": 78,
+      "balls": 52,
+      "fours": 8,
+      "sixes": 2
+    },
+    "currentBowler": {
+      "name": "Pat Cummins",
+      "runs": 48,
+      "wickets": 2,
+      "overs": 7
+    },
+    "recentOvers": ["1W", "4", "0", "6", "2", "1", "0", "4", "1", "2", "0", "3"]
+  },
+  "match_2": {
+    "id": "match_2",
+    "title": "Pakistan vs England - T20I",
+    "date": "8 February 2026",
+    "venue": "National Stadium Karachi",
+    "status": "Innings 2 - Live",
+    "teams": {
+      "batting": {
+        "name": "Pakistan",
+        "runs": 156,
+        "wickets": 5,
+        "overs": 18.3
+      },
+      "bowling": {
+        "name": "England",
+        "runs": 163,
+        "wickets": 7,
+        "overs": 20
+      }
+    },
+    "currentBatsman": {
+      "name": "Mohammad Rizwan",
+      "runs": 45,
+      "balls": 38,
+      "fours": 4,
+      "sixes": 1
+    },
+    "currentBowler": {
+      "name": "Jofra Archer",
+      "runs": 32,
+      "wickets": 2,
+      "overs": 4
+    },
+    "recentOvers": ["W", "1", "2", "0", "1", "1", "0", "1", "2", "0", "W", "4"]
+  },
+  "match_3": {
+    "id": "match_3",
+    "title": "West Indies vs South Africa - Tests",
+    "date": "8 February 2026",
+    "venue": "Kensington Oval Barbados",
+    "status": "Day 2 - Morning Session",
+    "teams": {
+      "batting": {
+        "name": "West Indies",
+        "runs": 312,
+        "wickets": 4,
+        "overs": 85
+      },
+      "bowling": {
+        "name": "South Africa",
+        "runs": 312,
+        "wickets": 4,
+        "overs": 85
+      }
+    },
+    "currentBatsman": {
+      "name": "Jermaine Blackwood",
+      "runs": 67,
+      "balls": 143,
+      "fours": 7,
+      "sixes": 0
+    },
+    "currentBowler": {
+      "name": "Kagiso Rabada",
+      "runs": 54,
+      "wickets": 2,
+      "overs": 18
+    },
+    "recentOvers": ["0", "1", "0", "2", "1", "0", "1", "0", "0", "1", "2", "0"]
+  }
+}

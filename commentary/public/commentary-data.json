@@ -1,0 +1,38 @@
+{
+  "match_1": {
+    "matchTitle": "India vs Australia - ODI",
+    "matchStatus": "Innings 1 - Live",
+    "commentary": [
+      "🏏 INCREDIBLE! Virat Kohli is absolutely DOMINATING this bowling attack! That's his second six of the over!",
+      "🎤 The Australian bowlers look absolutely shell-shocked. Pat Cummins has been taken apart like a child's toy!",
+      "📊 With 245 on the board and only 4 wickets down, India is setting up for a MONSTER total!",
+      "⭐ This is batting MASTERCLASS! The way Kohli is reading the length and hitting through the line is SENSATIONAL!",
+      "🔥 Australia needs to find a breakthrough soon or this match could get away from them completely!",
+      "💥 Another boundary! Kohli is in BEAST MODE today! The MCG crowd is going absolutely MENTAL!"
+    ]
+  },
+  "match_2": {
+    "matchTitle": "Pakistan vs England - T20I",
+    "matchStatus": "Innings 2 - Live",
+    "commentary": [
+      "⚡ What a THRILLER this is! Mohammad Rizwan fighting back with some aggressive batting!",
+      "🎯 Two wickets in quick succession has made this T20 absolutely BONKERS!",
+      "🚀 Jofra Archer is bowling out of his skin with 2 wickets already!",
+      "😰 Can Pakistan hold on? The pressure is MOUNTING with every ball!",
+      "🔴 England's bowling attack looks absolutely SHARP today!",
+      "💪 Rizwan is showing some GRIT and DETERMINATION! This partnership is crucial for Pakistan!"
+    ]
+  },
+  "match_3": {
+    "matchTitle": "West Indies vs South Africa - Test",
+    "matchStatus": "Day 2 - Morning Session",
+    "commentary": [
+      "🎪 A proper Test match battle is unfolding here at Kensington Oval!",
+      "⏰ 85 overs have been bowled, and the West Indies have put together 312 runs with 4 wickets down.",
+      "🛡️ Jermaine Blackwood is showing some excellent technique against Rabada's short ball strategy.",
+      "📈 South Africa's bowling has been disciplined, but they need that breakthrough to break this partnership.",
+      "🏆 Test cricket at its finest! This is the kind of cricket that separates the men from the boys!",
+      "💭 The ball is reversing nicely now as it ages - this could be a key phase in the match!"
+    ]
+  }
+}
